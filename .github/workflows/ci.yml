@@ -1,0 +1,14 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup show
+      - name: Build without the embedded Dynamips
+        run: touch crates/nervi-agent/assets/dynamips-x86_64
+      - run: cargo clippy --workspace
+      - run: cargo test --workspace

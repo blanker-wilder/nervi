@@ -1,0 +1,12 @@
+[package]
+name = "nervi-proto"
+description = "Nervi wire protocol shared by the agent and the hub: the binary frame codec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+base64 = "0.23.1"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"

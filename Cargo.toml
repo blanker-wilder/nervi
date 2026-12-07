@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = ["crates/nervi-proto", "crates/nervi-agent", "crates/nervi-hub", "crates/nervi-relay", "crates/nervi-guest"]
+
+[workspace.package]
+version = "0.2.131"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/blanker-wilder/nervi"
+publish = false
+
+[workspace.dependencies]
+nervi-proto = { path = "crates/nervi-proto" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

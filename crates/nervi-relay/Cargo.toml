@@ -1,0 +1,21 @@
+[package]
+name = "nervi-relay"
+description = "Nervi console relay"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum = { version = "0.8", features = ["ws"] }
+base64 = "0.23.1"
+futures-util = "0.3.34"
+nervi-hub = { path = "../nervi-hub" }
+nervi-proto.workspace = true
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "net", "time", "signal", "sync"] }
+
+[dev-dependencies]
+tokio-tungstenite = { version = "0.30.0", features = ["connect"] }
+nervi-agent = { path = "../nervi-agent" }

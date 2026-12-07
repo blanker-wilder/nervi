@@ -1,0 +1,5 @@
+/target
+/dist
+/target-dbg
+# Dynamips (GPL-2.0) is built from source by script/build_dynamips.sh, never committed; see crates/nervi-agent/assets/README.md
+/crates/nervi-agent/assets/dynamips-x86_64

@@ -1,0 +1,7 @@
+ Id   Name            State
+--------------------------------
+ 5    vm-run          running
+ 6    vm-pause        paused
+ 7    nervi-lab7-r1   running
+ -    vm-stop         shut off
+
